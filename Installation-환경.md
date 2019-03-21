@@ -1,4 +1,3 @@
-# 사용 환경
 1. 본 앱은 Android studio로 만들었습니다.
 2. Android studio 3.13 버전 이상 사용 권장
 3. 본 앱은 https://github.com/Jihyeon-Yoon/SomeoneLovesYou 에서 다운로드 받을 수 있습니다.
