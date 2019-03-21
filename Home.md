@@ -1,1 +1,10 @@
-Welcome to the SomeoneLovesYou wiki!
+# 프로젝트 개요
+*  APP Name: SOMEONE (Someone Loves You)
+*  Brief Description
+   New Social Networking Service based on Emotion Analysis System
+*  Composition: 3 Repositories
+   1. Mobile App (SomeoneLovesYou)
+   2. EmotionAnalysis (EmontionAnalysis-Korean-)
+      https://github.com/jmandy/EmontionAnalysis-Korean-
+   3. Server (SomeoneLovesYou)
+      https://github.com/tlaabs/SomeoneLovesYou
